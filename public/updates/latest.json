@@ -1,11 +1,11 @@
 {
-  "version": "0.3.16",
-  "notes": "WorkOS 0.3.16",
-  "pub_date": "2026-10-30T09:47:48.376Z",
+  "version": "0.3.17",
+  "notes": "WorkOS 0.3.17",
+  "pub_date": "2026-12-01T19:29:47.231Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2dBYmEwc1IvVm1JcVhZMzkxZFNZT1ZnQ29GVDhhdlVZbXBLdEFsd0RKZlN2SVRvRjRhRmtwM01PZDRDSGxHalQ0ck84WEMrK292Nnk5RE9SU0Z5REpNWGF2NWFqNXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzMzUzMzM3CWZpbGU6V29ya09TXzAuMy4xNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjE2CmRjVzNpcGhhemxCNmo5T2krMmpGVzFMZW9BcWVVSHRoeHRXOFp0U3NQN251WnZlSkpDKzJqUTBIN29xMjBHQityeFJweEVjZTk5WkNVSzdndzZiUEJ3PT0K",
-      "url": "https://work-os-peach.vercel.app/downloads/WorkOS-Setup-0.3.16-x64.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2dBYmEwc1IvVnV0MEZEbW9lak9zSUZvYTRRdHhXODg4eEQ2MExLTFZHK2dNWTZnSU1ZVUtWSVlYNWRwSjFvTDRtOXN4NzJCT0lYU2JRdlMzelpWeVM5bUVUN2VRT0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMxMTM1CWZpbGU6V29ya09TXzAuMy4xN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjE3Cm5HZENueE5SVmJaQnZzbmRDa1RNdnczMVU3NTVPZTVnemZDZ1FKZU5rM1VsUHNvZHlqNlZZSmNRK0ZnUUpXbkdVd1M4Z2pGNmx6OUR2NHVIeG10NUFnPT0K",
+      "url": "https://work-os-peach.vercel.app/downloads/WorkOS-Setup-0.3.17-x64.exe"
     }
   }
 }
